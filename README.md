@@ -9,11 +9,26 @@ Eldritch is a community-driven dark theme inspired by Lovecraftian horror. With 
 Main Theme repo can be found [here](https://github.com/eldritch-theme/eldritch)
 
 ### Showcase
-<!-- Your screenshot should go here -->
-<img src="screenshot.png" alt="Screenshot"/><br/>
+
+<details>
+    <summary>🦑 Cthulhu (Default)</summary>
+    <img src=".github/screenshots/cthulhu.webp" alt="Cthulhu"/>
+</details>
+<details>
+    <summary>🌀 Abyss (Darker)</summary>
+    <img src=".github/screenshots/abyss.webp" alt="Abyss"/>
+</details>
+<details>
+    <summary>🌅 Dusk (Light)</summary>
+    <img src=".github/screenshots/dusk.webp" alt="Dusk"/>
+</details>
 
 ### Installation
 
-1. Download [`Eldritch.itermcolors`](https://github.com/eldritch-theme/iterm2/blob/master/Eldritch.itermcolors).
-2. Import into iTerm2 (Settings -> Profile -> Colors -> Color Presets… -> Import…)
-3. Cthulhu ftagn!
+1. Download your preferred palette:
+   - 🦑 Cthulhu (Default): [`Eldritch.itermcolors`](https://github.com/eldritch-theme/iterm2/blob/master/Eldritch.itermcolors)
+   - 🌀 Abyss (Darker): [`Eldritch-Abyss.itermcolors`](https://github.com/eldritch-theme/iterm2/blob/master/Eldritch-Abyss.itermcolors)
+   - 🌅 Dusk (Light): [`Eldritch-Dusk.itermcolors`](https://github.com/eldritch-theme/iterm2/blob/master/Eldritch-Dusk.itermcolors)
+2. Import it into iTerm2: **Settings** > **Profiles** > **Colors** > **Color Presets…** > **Import…**
+3. Select the imported preset from the same **Color Presets…** menu
+4. Cthulhu ftagn!
